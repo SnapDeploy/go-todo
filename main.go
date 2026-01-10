@@ -245,3 +245,4 @@ func deleteTodo(w http.ResponseWriter, r *http.Request, id int) {
 	json.NewEncoder(w).Encode(map[string]string{"message": "Todo deleted"})
 }
 
+
